@@ -1,5 +1,9 @@
 # remarkable2-backup
 
+[![Build and publish image](https://github.com/IanWesterGitHub/remarkable2-backup/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/IanWesterGitHub/remarkable2-backup/actions/workflows/build.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Image on GHCR](https://img.shields.io/badge/image-ghcr.io-blue?logo=docker&logoColor=white)](https://github.com/IanWesterGitHub/remarkable2-backup/pkgs/container/remarkable2-backup)
+
 Automatic, zero-install backups of a **reMarkable 2** tablet to any Docker host: a NAS, a Raspberry Pi, a Linux server or a Mac.
 
 - **Nothing to install on the tablet.** It uses the tablet's built-in SSH server.
