@@ -3,6 +3,7 @@
 [![Build and publish image](https://github.com/IanWesterGitHub/remarkable2-backup/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/IanWesterGitHub/remarkable2-backup/actions/workflows/build.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Image on GHCR](https://img.shields.io/badge/image-ghcr.io-blue?logo=docker&logoColor=white)](https://github.com/IanWesterGitHub/remarkable2-backup/pkgs/container/remarkable2-backup)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/iangwebster)
 
 Automatic, zero-install backups of a **reMarkable 2** tablet to any Docker host: a NAS, a Raspberry Pi, a Linux server or a Mac.
 
@@ -158,6 +159,12 @@ On a Mac, Docker Desktop must be running and the Mac awake for backups to happen
 ## What this doesn't do
 
 It doesn't sync anything to reMarkable's apps, and it doesn't convert notebooks to PDF. Without a Connect subscription, files you haven't used for 50 days drop out of reMarkable's cloud; this keeps a complete, independent copy of everything on the tablet regardless.
+
+## Support this project
+
+remarkable2-backup is free to use. If you find it useful, you can buy me a coffee to help with development and hosting costs:
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/iangwebster)
 
 ## License
 
